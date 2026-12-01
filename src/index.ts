@@ -14,3 +14,26 @@ const getAvailabilityMessage =
     }
 };
 
+console.log(getBookInfo(title, author));
+console.log(getAvailabilityMessage(isAvailable));
+console.log(getAvailabilityMessage(false));
+
+// Additional task
+
+type Book = {
+    title: string;
+    author: string;
+    isAvailable: boolean;
+};
+
+const book: Book = {
+    title: "Гарри Поттер",
+    author: "Джоан Роулинг",
+    isAvailable: true
+};
+
+function getBookDetails(book: Book): string {
+    return `${book.title} — ${book.author}. ${getAvailabilityMessage(book.isAvailable)}`;
+}
+
+console.log(getBookDetails(book));
